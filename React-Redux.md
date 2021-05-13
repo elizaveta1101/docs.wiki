@@ -3,6 +3,10 @@
 * [Actions](https://github.com/elizaveta1101/docs/wiki/React-Redux#actions)
 * [Reducers](https://github.com/elizaveta1101/docs/wiki/React-Redux#reducers)
 * [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/React-Redux#listening--subscribing)
+* * [1 way](https://github.com/elizaveta1101/docs/wiki/React-Redux#1-way)
+* * * [Class component](https://github.com/elizaveta1101/docs/wiki/React-Redux#1-way)
+* * * [Functional component](https://github.com/elizaveta1101/docs/wiki/React-Redux#1-way)
+* * [2 way](https://github.com/elizaveta1101/docs/wiki/React-Redux#2-way)
 * [Async Code](https://github.com/elizaveta1101/docs/wiki/React-Redux#async-code)
 
 # Installation 
@@ -115,8 +119,8 @@ export const rootReducer = combineReducers({
 
 # Listening & Subscribing
 
-## 1 способ 
-### _Пример для классовых компонент:_
+## 1 way
+### _Class component example:_
 Создаем класс как обычно, однако теперь прежде чем добавить dispatch в функцию, необходимо его "конвертировать" в props компонента:
 
 ```javascript
@@ -144,7 +148,7 @@ export default connect(mapStateToProps, mapDispatchToProps)(PostForm)
     mapDispatchToProps - объект с dispatch, которые надо добавить в props 
     connect - функция из react-redux
 
-### _Пример для функциональных компонент:_
+### _Functional component example:_
 Все делается аналогично:
 
 ```javascript
@@ -164,7 +168,7 @@ const mapStateToProps = state => {
 export default connect(mapStateToProps, null)(Posts)
 ```
 
-## 2 способ
+## 2 way
 Получаем необходимые параметры из store внутри компоненты, экспортируем саму компоненту (не используем функцию connect).
 Для получения данных внутри компоненты нужны функции из react-redux
 
