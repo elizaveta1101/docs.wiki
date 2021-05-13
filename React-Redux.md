@@ -32,10 +32,6 @@
 
 `npm i redux-logger`
 
-# Initialization 
-В файле **index.js** инициализируется store.
-
-
 # Store
 Store содержит в себе информацию по всем состояниям  
 
