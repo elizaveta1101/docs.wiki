@@ -8,8 +8,8 @@
     * [Functional component](https://github.com/elizaveta1101/docs/wiki/React-Redux#functional-component-example)
   * [2nd way](https://github.com/elizaveta1101/docs/wiki/React-Redux#2nd-way)
 * [Async Code](https://github.com/elizaveta1101/docs/wiki/React-Redux#async-code)
-  * [С помощью redux-thunk](https://github.com/elizaveta1101/docs/wiki/React-Redux#1st-way)
-  * [С помощью redux-saga](https://github.com/elizaveta1101/docs/wiki/React-Redux#2nd-way)
+  * [С помощью redux-thunk](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-thunk)
+  * [С помощью redux-saga](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-saga)
 
 # Installation 
 
@@ -207,7 +207,7 @@ export default () => {
 # Async Code
 Добавление асинхронного кода происходит двумя способами
 
-## 1st way (redux-thunk)
+## using redux-thunk
 В action добавляется асинхронный код
 
 ```javascript
@@ -229,7 +229,7 @@ export function fetchPosts() {
 }
 ```
 
-## 2nd way (redux-saga)
+## using redux-saga
 
 Асинхронный код выносится отдельно
 
