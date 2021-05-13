@@ -62,9 +62,9 @@ export function changeTheme(newTheme) {
 
 Что есть что?
 
-``type - тип action, устанавливаем сами``
+``**type** - тип action, устанавливаем сами``
 
-``payload - данные, которые надо передать в функции reducer``
+``**payload** - данные, которые надо передать в функции reducer``
 
 Все типы экшенов выносим в отдельный файл и записываем в константы (чтобы не было ошибок в выполнении при опечатках):
 
@@ -119,9 +119,9 @@ themeBtn.addEventListener('click', () => {
 
 Что есть что?
 
-``changeTheme(newTheme) - функция, возвращающая action``
+``**changeTheme(newTheme)** - функция, возвращающая action``
 
-``store.dispatch() - функция, запускающая reducer для обработки action``
+``**store.dispatch()** - функция, запускающая reducer для обработки action``
 
 # Async Code
 Добавление асинхронного кода происходит в action-функции (!!! только при подключенном **thunk middleware**). Пример:
