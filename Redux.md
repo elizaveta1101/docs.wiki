@@ -64,6 +64,18 @@ export function changeTheme(newTheme) {
 
 ``payload - данные, которые надо передать в функции reducer``
 
+Все типы экшенов выносим в отдельный файл и записываем в константы (чтобы не было ошибок в выполнении при опечатках):
+
+```javascript
+./types.js
+
+export const INCREMENT = 'INCREMENT';
+export const DECREMENT = 'DECREMENT';
+export const CHANGE_THEME = 'CHANGE_THEME';
+export const LOCK_BTN = 'LOCK_BTN';
+export const UNLOCK_BTN = 'UNLOCK_BTN';
+```
+
 # Reducers
 
 Записываем reducers в отдельные функции. 
