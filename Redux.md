@@ -1,5 +1,5 @@
 # How does it work?
-![Data-flow](/images/data-flow.png)
+[Data-flow](images/data-flow.png)
 
 # STORE
 
