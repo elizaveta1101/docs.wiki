@@ -1,1 +1,227 @@
-# react+redux
+* [Installation](https://github.com/elizaveta1101/docs/wiki/Redux#installtion)
+* [Store](https://github.com/elizaveta1101/docs/wiki/Redux#store)
+* [Actions](https://github.com/elizaveta1101/docs/wiki/Redux#actions)
+* [Reducers](https://github.com/elizaveta1101/docs/wiki/Redux#reducers)
+* [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/Redux#listening--subscribing)
+* [Async Code](https://github.com/elizaveta1101/docs/wiki/Redux#async-code)
+
+# Installation 
+
+## **React**
+`npm i react react-dom`
+
+## **Redux**
+`npm i react-redux`
+
+## **Redux Devtools Extension**
+Расширение для браузера. Позволяет при инициализации хранилища не добавлять лишнюю строчку.
+
+`npm i redux-devtools-extension`
+
+## **Redux Middlewares**
+
+* Redux thunk 
+
+Для добавления асинхронного кода в actions
+
+`npm i redux-thunk`
+
+* Redux logger
+
+Для вывода в консоль состояния приложения после каждого изменения.
+
+`npm i redux-logger`
+
+# Initialization 
+В файле **index.js** инициализируется store.
+
+
+# Store
+Store содержит в себе информацию по всем состояниям  
+
+## Initiallization 
+
+```javascript
+const store = createStore(
+    rootReducer,
+    composeWithDevTools(
+        applyMiddleware(thunk, logger)
+    )
+);
+```
+
+Компонент <App /> перед добавлением в render() надо обернуть в Provider (react-redux) для связи компонент с хранилищем состояния приложения. 
+
+```javascript
+const app = (
+  <Provider store={store}>
+    <App />
+  </Provider>
+)
+```
+
+# Actions
+Записываем в виде функций, возвращающих объект с типом экшена и данными (необязательно)
+
+```javascript
+export function changeTheme(newTheme) {
+    return {
+        type: CHANGE_THEME,
+        payload: newTheme
+    }
+}
+```
+
+Что есть что?
+
+``**type** - тип action, устанавливаем сами``
+
+``**payload** - данные, которые надо передать в функции reducer``
+
+Все типы экшенов выносим в отдельный файл и записываем в константы (чтобы не было ошибок в выполнении при опечатках):
+
+```javascript
+./types.js
+
+export const INCREMENT = 'INCREMENT';
+export const DECREMENT = 'DECREMENT';
+export const CHANGE_THEME = 'CHANGE_THEME';
+export const LOCK_BTN = 'LOCK_BTN';
+export const UNLOCK_BTN = 'UNLOCK_BTN';
+```
+
+# Reducers
+
+Записываем reducers в отдельные функции. 
+Структура:
+
+```javascript
+function _reducer(state = initialState, action) {
+    switch (action.type) {
+        case _1:
+            return { ...state, changes};
+        case _2:
+            return { ...state, changes};
+        default: return state;
+    }
+}
+```
+
+Объединяем все редьюсеры в один rootReducer:
+
+```javascript
+export const rootReducer = combineReducers({
+    _1: _1Reducer,
+    _2: _2Reducer,
+    _3: _3Reducer
+})
+```
+
+# Listening & Subscribing
+
+## 1 способ 
+### _Пример для классовых компонент:_
+Создаем класс как обычно, однако теперь прежде чем добавить dispatch в функцию, необходимо его "конвертировать" в props компонента:
+
+```javascript
+const mapDispatchToProps = {
+    createPost, showAlert
+} 
+```
+
+Также для получения данных из состояния приложения (созданного store), необходимо их "конвертировать" в props компонента: 
+
+```javascript
+const mapStateToProps = state => ({
+    alert: state.app.alert
+})
+```
+Экспорт компонента:
+
+```javascript
+import { connect } from 'react-redux'
+--//--//--//--
+export default connect(mapStateToProps, mapDispatchToProps)(PostForm)
+```
+
+где mapStateToProps - функция, добавляющая указанные состояния store в props 
+    mapDispatchToProps - объект с dispatch, которые надо добавить в props 
+    connect - функция из react-redux
+
+### _Пример для функциональных компонент:_
+Все делается аналогично:
+
+```javascript
+const Posts = ({ syncPosts }) => {
+    if (!syncPosts.length) {
+        return <p className="text-center">Постов пока нет</p>
+    }
+    return syncPosts.map(post => <Post post={post} key={post.id} />)
+}
+
+const mapStateToProps = state => {
+    return {
+        syncPosts: state.posts.posts
+    }
+}
+
+export default connect(mapStateToProps, null)(Posts)
+```
+
+## 2 способ
+Получаем необходимые параметры из store внутри компоненты, экспортируем саму компоненту (не используем функцию connect).
+Для получения данных внутри компоненты нужны функции из react-redux
+
+```javascript
+import { useDispatch, useSelector } from 'react-redux'
+Comp = () => {
+   const dispatch = useDispatch()
+   const data= useSelector(state => state.[pathToData])
+}
+```
+Пример компоненты:
+
+```javascript
+export default () => {
+    const dispatch = useDispatch()
+    const posts = useSelector(state => state.posts.fetchedPosts)
+    const loading = useSelector(state => state.app.loading)
+
+    if (loading) {
+        return <Loader />
+    }
+
+    if (!posts.length) {
+        return <button 
+            className="btn btn-primary"
+            onClick={()=>{dispatch(fetchPosts())}}
+        >Загрузить</button>
+    }
+    return posts.map(post => <Post post={post} key={post.id} />)
+}
+```
+
+# Async Code
+Добавление асинхронного кода происходит двумя способами
+1. в action-функции (!!! только при подключенном **thunk middleware**). Пример:
+
+```javascript
+export function fetchPosts() {
+    return async dispatch => {
+        try {
+            dispatch(showLoader());
+            const response = await fetch('https://jsonplaceholder.typicode.com/posts?_limit=5');
+            const json = await response.json();
+            setTimeout(() => {
+                dispatch({ type: FETCH_POSTS, payload: json });
+                dispatch(hideLoader());
+            }, 500);
+        } catch {
+            dispatch(showAlert('Ошибка!! Данные не были найдены'));
+            dispatch(hideLoader());
+        }
+    }
+}
+```
+
+2. С помощью Redux-saga
