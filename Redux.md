@@ -32,5 +32,9 @@
 
 `npm i redux-logger`
 
-# STORE
+# Store
 Store содержит в себе информацию по всем состояниям  
+
+# Actions
+
+# Reducers
