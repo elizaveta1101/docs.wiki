@@ -4,6 +4,8 @@
 * [Actions](https://github.com/elizaveta1101/docs/wiki/Redux#actions)
 * [Reducers](https://github.com/elizaveta1101/docs/wiki/Redux#reducers)
 * [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/Redux#listening--subscribing)
+* [Async Code](https://github.com/elizaveta1101/docs/wiki/Redux#async-code)
+
 # How does it work?
 
 ![Data-flow](https://github.com/elizaveta1101/docs/blob/master/images/data-flow.png)
@@ -120,3 +122,18 @@ themeBtn.addEventListener('click', () => {
 ``changeTheme(newTheme) - функция, возвращающая action``
 
 ``store.dispatch() - функция, запускающая reducer для обработки action``
+
+# Async Code
+Добавление асинхронного кода происходит в action-функции (!!! только при подключенном **thunk middleware**). Пример:
+
+```javascript
+export function asyncIncrement() {
+    return function (dispatch) {
+        dispatch(lockBtn());
+        setTimeout(() => {
+            dispatch(increment());
+            dispatch(unlockBtn());
+        }, 2000);
+    }
+}
+```
