@@ -18,5 +18,17 @@
 
 `npm i redux-devtools-extension`
 
+## **Redux Middlewares**
+
+* Redux thunk 
+Для добавления асинхронного кода в actions
+
+`npm i redux-thunk`
+
+* Redux logger
+Для вывода в консоль состояния приложения после каждого изменения.
+
+`npm i redux-logger`
+
 # STORE
 Store содержит в себе информацию по всем состояниям  
