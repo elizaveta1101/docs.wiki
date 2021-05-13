@@ -3,7 +3,7 @@
 * [Actions](https://github.com/elizaveta1101/docs/wiki/React-Redux#actions)
 * [Reducers](https://github.com/elizaveta1101/docs/wiki/React-Redux#reducers)
 * [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/React-Redux#listening--subscribing)
-  * [1st way](https://github.com/elizaveta1101/docs/wiki/React-Redux#1st-way)
+  * [С помощью ``mapdispatchtoprops``, ``mapstatetoprops`` и ``connect``](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-mapdispatchtoprops-mapstatetoprops-connect)
     * [Class component](https://github.com/elizaveta1101/docs/wiki/React-Redux#class-component-example)
     * [Functional component](https://github.com/elizaveta1101/docs/wiki/React-Redux#functional-component-example)
   * [2nd way](https://github.com/elizaveta1101/docs/wiki/React-Redux#2nd-way)
