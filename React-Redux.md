@@ -8,8 +8,8 @@
     * [Functional component](https://github.com/elizaveta1101/docs/wiki/React-Redux#functional-component-example)
   * [С помощью ``usedispatch`` и ``useselector``](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-usedispatch-useselector)
 * [Async Code](https://github.com/elizaveta1101/docs/wiki/React-Redux#async-code)
-  * [С помощью redux-thunk](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-thunk)
-  * [С помощью redux-saga](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-saga)
+  * [С помощью ``redux-thunk``](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-thunk)
+  * [С помощью ``redux-saga``](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-saga)
 
 # Installation 
 
