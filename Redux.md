@@ -3,7 +3,7 @@
 * [Store](https://github.com/elizaveta1101/docs/wiki/Redux#store)
 * [Actions](https://github.com/elizaveta1101/docs/wiki/Redux#actions)
 * [Reducers](https://github.com/elizaveta1101/docs/wiki/Redux#reducers)
-* [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/Redux#listening-&-subscribing)
+* [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/Redux#listening--subscribing)
 # How does it work?
 
 ![Data-flow](https://github.com/elizaveta1101/docs/blob/master/images/data-flow.png)
