@@ -6,7 +6,7 @@
   * [С помощью ``mapdispatchtoprops``, ``mapstatetoprops`` и ``connect``](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-mapdispatchtoprops-mapstatetoprops-connect)
     * [Class component](https://github.com/elizaveta1101/docs/wiki/React-Redux#class-component-example)
     * [Functional component](https://github.com/elizaveta1101/docs/wiki/React-Redux#functional-component-example)
-  * [2nd way](https://github.com/elizaveta1101/docs/wiki/React-Redux#2nd-way)
+  * [С помощью ``usedispatch`` и ``useselector``](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-usedispatch-useselector)
 * [Async Code](https://github.com/elizaveta1101/docs/wiki/React-Redux#async-code)
   * [С помощью redux-thunk](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-thunk)
   * [С помощью redux-saga](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-saga)
