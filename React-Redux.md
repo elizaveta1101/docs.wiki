@@ -121,7 +121,7 @@ export const rootReducer = combineReducers({
 
 # Listening & Subscribing
 
-## 1st way
+## Using mapDispatchToProps, mapStateToProps, connect
 ### _Class component example:_
 Создаем класс как обычно, однако теперь прежде чем добавить dispatch в функцию, необходимо его "конвертировать" в props компонента:
 
@@ -170,7 +170,7 @@ const mapStateToProps = state => {
 export default connect(mapStateToProps, null)(Posts)
 ```
 
-## 2nd way
+## Using useDispatch, useSelector
 Получаем необходимые параметры из store внутри компоненты, экспортируем саму компоненту (не используем функцию connect).
 Для получения данных внутри компоненты нужны функции из react-redux
 
