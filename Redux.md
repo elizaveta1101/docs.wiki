@@ -47,20 +47,39 @@ const store = createStore(
 ```
 
 # Actions
-
-# Reducers
-
-# Listening & Subscribing
-Пример: меняем состояние при клике по кнопке.
+Записываем в виде функций, возвращающих объект с типом экшена и данными (необязательно)
 
 ```
-addBtn.addEventListener('click', () => {
-    store.dispatch(increment());
-}); 
+export function changeTheme(newTheme) {
+    return {
+        type: CHANGE_THEME,
+        payload: newTheme
+    }
+}
 ```
 
 Что есть что?
 
-``increment() - функция, возвращающая объект экшен``
+``type - тип action, устанавливаем сами``
 
-``store.dispatch() - функция для запуска обработки экшена редьюсерами``
+``payload - данные, которые надо передать в функции reducer``
+
+# Reducers
+
+# Listening & Subscribing
+Пример: меняем тему страницы при клике по кнопке.
+
+```javascript
+themeBtn.addEventListener('click', () => {
+    const newTheme = document.body.classList.contains('light')
+    ? 'dark'
+    : 'light';
+    store.dispatch(changeTheme(newTheme));
+});
+```
+
+Что есть что?
+
+``changeTheme(newTheme) - функция, возвращающая action``
+
+``store.dispatch() - функция, запускающая reducer для обработки action``
