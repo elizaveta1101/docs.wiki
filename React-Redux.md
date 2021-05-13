@@ -174,6 +174,7 @@ export default connect(mapStateToProps, null)(Posts)
 
 ```javascript
 import { useDispatch, useSelector } from 'react-redux'
+--//--//--//--
 Comp = () => {
    const dispatch = useDispatch()
    const data= useSelector(state => state.[pathToData])
