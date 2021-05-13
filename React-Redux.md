@@ -3,11 +3,13 @@
 * [Actions](https://github.com/elizaveta1101/docs/wiki/React-Redux#actions)
 * [Reducers](https://github.com/elizaveta1101/docs/wiki/React-Redux#reducers)
 * [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/React-Redux#listening--subscribing)
-  * [1 way](https://github.com/elizaveta1101/docs/wiki/React-Redux#1-way)
+  * [1st way](https://github.com/elizaveta1101/docs/wiki/React-Redux#1st-way)
     * [Class component](https://github.com/elizaveta1101/docs/wiki/React-Redux#class-component-example)
     * [Functional component](https://github.com/elizaveta1101/docs/wiki/React-Redux#functional-component-example)
-  * [2 way](https://github.com/elizaveta1101/docs/wiki/React-Redux#2-way)
+  * [2nd way](https://github.com/elizaveta1101/docs/wiki/React-Redux#2nd-way)
 * [Async Code](https://github.com/elizaveta1101/docs/wiki/React-Redux#async-code)
+  * [С помощью redux-thunk](https://github.com/elizaveta1101/docs/wiki/React-Redux#1st-way)
+  * [С помощью redux-saga](https://github.com/elizaveta1101/docs/wiki/React-Redux#2nd-way)
 
 # Installation 
 
@@ -119,7 +121,7 @@ export const rootReducer = combineReducers({
 
 # Listening & Subscribing
 
-## 1 way
+## 1st way
 ### _Class component example:_
 Создаем класс как обычно, однако теперь прежде чем добавить dispatch в функцию, необходимо его "конвертировать" в props компонента:
 
@@ -168,7 +170,7 @@ const mapStateToProps = state => {
 export default connect(mapStateToProps, null)(Posts)
 ```
 
-## 2 way
+## 2nd way
 Получаем необходимые параметры из store внутри компоненты, экспортируем саму компоненту (не используем функцию connect).
 Для получения данных внутри компоненты нужны функции из react-redux
 
@@ -204,7 +206,9 @@ export default () => {
 
 # Async Code
 Добавление асинхронного кода происходит двумя способами
-1. в action-функции (!!! только при подключенном **thunk middleware**). Пример:
+
+## 1st way (redux-thunk)
+В action добавляется асинхронный код
 
 ```javascript
 export function fetchPosts() {
@@ -225,4 +229,9 @@ export function fetchPosts() {
 }
 ```
 
-2. С помощью Redux-saga
+## 2nd way (redux-saga)
+
+Асинхронный код выносится отдельно
+
+### Installation
+```npm i redux-saga```
