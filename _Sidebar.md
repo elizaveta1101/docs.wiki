@@ -1,5 +1,0 @@
-* [How does it work?](https://github.com/elizaveta1101/docs/wiki/Redux#how-does-it-work)
-* [Installation](https://github.com/elizaveta1101/docs/wiki/Redux#installtion)
-* [Store](https://github.com/elizaveta1101/docs/wiki/Redux#store)
-* [Actions](https://github.com/elizaveta1101/docs/wiki/Redux#actions)
-* [Reducers](https://github.com/elizaveta1101/docs/wiki/Redux#reducers)
