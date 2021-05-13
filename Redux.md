@@ -35,6 +35,15 @@
 # Store
 Store содержит в себе информацию по всем состояниям  
 
+## Initiallization 
+
+`const store = createStore(
+    rootReducer,
+    composeWithDevTools(
+        applyMiddleware(thunk, logger)
+    )
+);`
+
 # Actions
 
 # Reducers
