@@ -45,7 +45,22 @@ const store = createStore(
     )
 );
 ```
-# Listening & Subscribing
+
 # Actions
 
 # Reducers
+
+# Listening & Subscribing
+Пример: меняем состояние при клике по кнопке.
+
+```
+addBtn.addEventListener('click', () => {
+    store.dispatch(increment());
+}); 
+```
+
+Что есть что?
+
+``increment() - функция, возвращающая объект экшен``
+
+``store.dispatch() - функция для запуска обработки экшена редьюсерами``
