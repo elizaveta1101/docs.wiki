@@ -37,7 +37,7 @@ Store содержит в себе информацию по всем состо
 
 ## Initiallization 
 
-```javascipt
+```javascript
 const store = createStore(
     rootReducer,
     composeWithDevTools(
@@ -49,7 +49,7 @@ const store = createStore(
 # Actions
 Записываем в виде функций, возвращающих объект с типом экшена и данными (необязательно)
 
-```
+```javascript
 export function changeTheme(newTheme) {
     return {
         type: CHANGE_THEME,
