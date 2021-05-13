@@ -5,8 +5,17 @@
 * [Reducers](https://github.com/elizaveta1101/docs/wiki/Redux#reducers)
 
 # How does it work?
+
 ![Data-flow](https://github.com/elizaveta1101/docs/blob/master/images/data-flow.png)
 
-# STORE
+# Installation 
 
+## **REDUX**
+`npm i redux`
+
+## **Redux Devtools Extension**
+Расширение для браузера. Позволяет при инициализации хранилища не добавлять лишнюю строчку.
+`npm i redux-devtools-extension`
+
+# STORE
 Store содержит в себе информацию по всем состояниям  
