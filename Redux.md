@@ -10,11 +10,12 @@
 
 # Installation 
 
-## **REDUX**
+## **Redux**
 `npm i redux`
 
 ## **Redux Devtools Extension**
 Расширение для браузера. Позволяет при инициализации хранилища не добавлять лишнюю строчку.
+
 `npm i redux-devtools-extension`
 
 # STORE
