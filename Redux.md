@@ -1,5 +1,5 @@
-# Схема работы Redux
-![Data-flow](./images/data-flow.png)
+# How does it work?
+![Data-flow](/images/data-flow.png)
 
 # STORE
 
