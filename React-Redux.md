@@ -3,10 +3,10 @@
 * [Actions](https://github.com/elizaveta1101/docs/wiki/React-Redux#actions)
 * [Reducers](https://github.com/elizaveta1101/docs/wiki/React-Redux#reducers)
 * [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/React-Redux#listening--subscribing)
-* * [1 way](https://github.com/elizaveta1101/docs/wiki/React-Redux#1-way)
-* * * [Class component](https://github.com/elizaveta1101/docs/wiki/React-Redux#1-way)
-* * * [Functional component](https://github.com/elizaveta1101/docs/wiki/React-Redux#1-way)
-* * [2 way](https://github.com/elizaveta1101/docs/wiki/React-Redux#2-way)
+  * [1 way](https://github.com/elizaveta1101/docs/wiki/React-Redux#1-way)
+    * [Class component](https://github.com/elizaveta1101/docs/wiki/React-Redux#class-component-example)
+    * [Functional component](https://github.com/elizaveta1101/docs/wiki/React-Redux#functional -component-example)
+  * [2 way](https://github.com/elizaveta1101/docs/wiki/React-Redux#2-way)
 * [Async Code](https://github.com/elizaveta1101/docs/wiki/React-Redux#async-code)
 
 # Installation 
