@@ -1,9 +1,9 @@
-* [Installation](https://github.com/elizaveta1101/docs/wiki/Redux#installtion)
-* [Store](https://github.com/elizaveta1101/docs/wiki/Redux#store)
-* [Actions](https://github.com/elizaveta1101/docs/wiki/Redux#actions)
-* [Reducers](https://github.com/elizaveta1101/docs/wiki/Redux#reducers)
-* [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/Redux#listening--subscribing)
-* [Async Code](https://github.com/elizaveta1101/docs/wiki/Redux#async-code)
+* [Installation](https://github.com/elizaveta1101/docs/wiki/React_Redux#installtion)
+* [Store](https://github.com/elizaveta1101/docs/wiki/React_Redux#store)
+* [Actions](https://github.com/elizaveta1101/docs/wiki/React_Redux#actions)
+* [Reducers](https://github.com/elizaveta1101/docs/wiki/React_Redux#reducers)
+* [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/React_Redux#listening--subscribing)
+* [Async Code](https://github.com/elizaveta1101/docs/wiki/React_Redux#async-code)
 
 # Installation 
 
