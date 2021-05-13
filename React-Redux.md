@@ -236,7 +236,7 @@ export function fetchPosts() {
 ### Installation
 ```npm i redux-saga```
 
-Добавить в index.js
+Добавить в ``index.js``
 
 ```javascript
 import createSagaMiddleware from 'redux-saga'
@@ -257,9 +257,9 @@ const store = createStore(
 saga.run(sagaWatcher)
 ```
 
-где ``sagaWatcher`` - функция-генератор, которую пишем сами в отдельном файле sagas.js (см. ниже)
+где ``sagaWatcher`` - функция-генератор, которую пишем сами в отдельном файле ``sagas.js`` (см. ниже)
 
-``sagas.js``
+Файл ``sagas.js``
 
 ```javascript
 import {takeEvery, put, call} from 'redux-sags/effects'
