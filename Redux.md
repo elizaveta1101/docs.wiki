@@ -66,6 +66,31 @@ export function changeTheme(newTheme) {
 
 # Reducers
 
+Записываем reducers в отдельные функции. 
+Структура:
+
+```javascript
+function _reducer(state = initialState, action) {
+    switch (action.type) {
+        case _1:
+            return { ...state, changes};
+        case _2:
+            return { ...state, changes};
+        default: return state;
+    }
+}
+```
+
+Объединяем все редьюсеры в один rootReducer:
+
+```javascript
+export const rootReducer = combineReducers({
+    _1: _1Reducer,
+    _2: _2Reducer,
+    _3: _3Reducer
+})
+```
+
 # Listening & Subscribing
 Пример: меняем тему страницы при клике по кнопке.
 
