@@ -37,12 +37,14 @@ Store содержит в себе информацию по всем состо
 
 ## Initiallization 
 
-``const store = createStore(
+```javascipt
+const store = createStore(
     rootReducer,
     composeWithDevTools(
         applyMiddleware(thunk, logger)
     )
-);``
+);
+```
 
 # Actions
 
