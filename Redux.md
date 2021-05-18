@@ -5,6 +5,7 @@
 * [Reducers](https://github.com/elizaveta1101/docs/wiki/Redux#reducers)
 * [Listening & Subscribing](https://github.com/elizaveta1101/docs/wiki/Redux#listening--subscribing)
 * [Async Code](https://github.com/elizaveta1101/docs/wiki/Redux#async-code)
+* [Code example] (https://github.com/elizaveta1101/docs/tree/master/redux)
 
 # How does it work?
 
