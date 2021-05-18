@@ -10,6 +10,7 @@
 * [Async Code](https://github.com/elizaveta1101/docs/wiki/React-Redux#async-code)
   * [С помощью ``redux-thunk``](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-thunk)
   * [С помощью ``redux-saga``](https://github.com/elizaveta1101/docs/wiki/React-Redux#using-redux-saga)
+* [Code example] (https://github.com/elizaveta1101/docs/tree/master/react-redux)
 
 # Installation 
 
