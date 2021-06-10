@@ -23,7 +23,7 @@
 
 * ### tuple - few types in one array
 
-   _const <varible>: [type1, type2] = [value1, value2]_
+   const <varible>: [type1, type2] = [value1, value2]
 
    example: 
 
