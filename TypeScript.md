@@ -123,6 +123,8 @@ const contact: [string, number] = ['Lisa', 1234]
 
    example: 
 
-   ```type SomeType = string | null | undefined;```
+   ```
+type SomeType = string | null | undefined;
+```
 
 
