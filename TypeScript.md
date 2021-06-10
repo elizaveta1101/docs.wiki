@@ -40,26 +40,26 @@ tsc <filename>
 
 * ### Arrays
 
-```
-<type>[]` or `Array<type>
-```
+   ```
+   <type>[]` or `Array<type>
+   ```
 
    example: 
-```
-number[], string[, Array<string>
-```
+   ```
+   number[], string[, Array<string>
+   ```
 
   * ### Tuple - several types in one array
 
    ```
-const <varible>: [type1, type2] = [value1, value2]
-```
+   const <varible>: [type1, type2] = [value1, value2]
+   ```
 
    example: 
 
    ```
-const contact: [string, number] = ['Lisa', 1234]
-```
+   const contact: [string, number] = ['Lisa', 1234]
+   ```
 
 * ### Any 
 
@@ -122,8 +122,8 @@ const contact: [string, number] = ['Lisa', 1234]
 * ### null & undefined
 
    example: 
-```
-type SomeType = string | null | undefined;
-```
+   ```
+   type SomeType = string | null | undefined;
+   ```
 
 
