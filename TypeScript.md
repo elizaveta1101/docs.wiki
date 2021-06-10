@@ -122,8 +122,7 @@ const contact: [string, number] = ['Lisa', 1234]
 * ### null & undefined
 
    example: 
-
-   ```
+```
 type SomeType = string | null | undefined;
 ```
 
