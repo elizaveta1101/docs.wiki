@@ -11,74 +11,76 @@
 
 ## types
 
-* boolean
-* number - for int, float, bigint
-* string
+* ### boolean
+* ### number - for int, float, bigint
+* ### string
 
-* Arrays:
+* ### Arrays:
 
    `<type>[]` or `Array<type>`
 
    example: `number[], string[, Array<string>`
 
-* tuple - few types in one array
+* ### tuple - few types in one array
 
-`const <varible>: [type1, type2] = [value1, value2]`
+   _const <varible>: [type1, type2] = [value1, value2]_
 
-example: `const contact: [string, number] = ['Lisa', 1234]`
+   example: 
 
-* any 
+   `const contact: [string, number] = ['Lisa', 1234]`
 
-can chagne variable type in different parts of code without errors
+* ### any 
 
-example: 
+   can chagne variable type in different parts of code without errors
 
-`let variable: any = 42;
-variable = 'New string'
-variable = []`
+   example: 
 
-* types in functions:
+   `let variable: any = 42;
+   variable = 'New string'
+   variable = []`
 
-`function <name>(<value>: <type>, <value>: <type>, ...): <type> {}`
+* ### types in functions:
 
-if nothing returns then type = void
+   if nothing returns then type = void
+
+   `function <name>(<value>: <type>, <value>: <type>, ...): <type> {}`
 
 
-* type NEVER
+* ### type NEVER
 
-use NEVER when function returns error and does not complete or when constantly do smth
+   use NEVER when function returns error and does not complete or when constantly do smth
 
-examples:
+   examples:
 
-`function throwError(message: string): never {
-  throw new Error(message);
-}
-function infinite(message: string): never {
-  while (true) {
-  }
-}`
+   `function throwError(message: string): never {
+      throw new Error(message);
+   }
+   function infinite(message: string): never {
+     while (true) {
+     }
+   }`
 
-* your own types:
+* ### your own types:
 
-create alias using key word "type"
+   create alias using key word "type"
 
-example:
+   example:
 
-`type Login = string;
-const login: login = 'admin'`
+   `type Login = string;
+   const login: login = 'admin'`
 
-* using one of few possible types:
+* ### using one of few possible types:
 
-example:
+   example:
 
-`type ID = string | number;
-const id1: ID = 1234;
-const id2: ID = '1234';`
+   `type ID = string | number;
+   const id1: ID = 1234;
+   const id2: ID = '1234';`
 
-* null & undefined
+* ### null & undefined
 
-example: 
+   example: 
 
-`type SomeType = string | null | undefined;`
+   `type SomeType = string | null | undefined;`
 
 
