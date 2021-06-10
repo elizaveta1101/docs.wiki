@@ -10,9 +10,9 @@
   * [Any](https://github.com/elizaveta1101/docs/wiki/TypeScript#Any)
   * [functions](https://github.com/elizaveta1101/docs/wiki/TypeScript#types-in-functions)
   * [never](https://github.com/elizaveta1101/docs/wiki/TypeScript#type-NEVER)
-  * [own types](https://github.com/elizaveta1101/docs/wiki/TypeScript#your-own-types)
+  * [own types](https://github.com/elizaveta1101/docs/wiki/TypeScript#own-types)
   * [several types](https://github.com/elizaveta1101/docs/wiki/TypeScript#several-types)
-  * [null & undefined](https://github.com/elizaveta1101/docs/wiki/TypeScript#several-types)
+  * [null & undefined](https://github.com/elizaveta1101/docs/wiki/TypeScript#null--undefined)
 
 ## Installation
 
@@ -77,7 +77,7 @@
      }
    }`
 
-* ### your own types:
+* ### own types:
 
    create alias using key word "type"
 
@@ -86,7 +86,7 @@
    `type Login = string;
    const login: login = 'admin'`
 
-* ### using one of several possible types:
+* ### several types
 
    example:
 
