@@ -1,70 +1,71 @@
-installation
+# installation
 
 `npm i -g typescript`
 
-convert to js
+# convert to js
 `tsc <filename>`
 
-how to set type?
+# how to set type?
 
-`<const, let, var> <variable>: <type> = <value>
+`<const, let, var> <variable>: <type> = <value>`
 
-types
+# types
 
-`
-boolean
-number - for int, float, bigint
-string
+* ## boolean
+* ## number - for int, float, bigint
+* ## string
 
-Arrays:
-   <type>[]
-   example: number[], string[]
+* ## Arrays:
+   `<type>[]`
+   `example: number[], string[]`
 or
-   Array<type>
-   example: Array<string>
+   `Array<type>`
+   example: `Array<string>`
 
-tuple - few types in one array
-   const <varible>: [type1, type2] = [value1, value2]
-   example: const contact: [string, number] = ['Lisa', 1234]
+* ## tuple - few types in one array
+   `const <varible>: [type1, type2] = [value1, value2]`
+   example: `const contact: [string, number] = ['Lisa', 1234]`
 
-any - can chagne variable type in different parts of code without errors
-   example: let variable: any = 42;
-            variable = 'New string'
-            variable = []
+* ## any 
+can chagne variable type in different parts of code without errors
+example: 
+`let variable: any = 42;
+variable = 'New string'
+variable = []`
 
-types in functions:
-function <name>(<value>: <type>, <value>: <type>, ...): <type> {
-}
-if nothing returns type = void
+* ## types in functions:
+`function <name>(<value>: <type>, <value>: <type>, ...): <type> {}`
+
+if nothing returns then type = void
 
 
-type NEVER
-
+* ## type NEVER
 use NEVER when function returns error and does not complete or when constantly do smth
 
 examples:
-function throwError(message: string): never {
+`function throwError(message: string): never {
   throw new Error(message);
 }
 function infinite(message: string): never {
   while (true) {
   }
-}
+}`
 
-your own types:
+* ## your own types:
 
 create alias using key word "type"
 example:
-type Login = string;
-const login: login = 'admin'
+`type Login = string;
+const login: login = 'admin'`
 
-using one of few possible types:
+* ## using one of few possible types:
 example:
-type ID = string | number;
+`type ID = string | number;
 const id1: ID = 1234;
-const id2: ID = '1234';
+const id2: ID = '1234';`
 
-null & undefined:
-example: type SomeType = string | null | undefined;
-`
+* ## null & undefined:
+example: 
+`type SomeType = string | null | undefined;`
+
 
