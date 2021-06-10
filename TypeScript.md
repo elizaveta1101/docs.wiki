@@ -12,7 +12,8 @@
 ## types
 
 * ### boolean
-* ### number - for int, float, bigint
+* ### number 
+   for int, float, bigint
 * ### string
 
 * ### Arrays:
