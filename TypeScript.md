@@ -1,5 +1,5 @@
 * [Installation](https://github.com/elizaveta1101/docs/wiki/TypeScript#installation)
-* [Converting to js](https://github.com/elizaveta1101/docs/wiki/TypeScript#Convertation-to-js)
+* [Converting to js](https://github.com/elizaveta1101/docs/wiki/TypeScript#Converting-to-js)
 * [How to set type?](https://github.com/elizaveta1101/docs/wiki/TypeScript#How-to-set-type?)
 
 ## Installation
