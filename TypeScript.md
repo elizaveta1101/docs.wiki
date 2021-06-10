@@ -52,9 +52,9 @@
 
    example: 
 
-   `let variable: any = 42;
+   ```let variable: any = 42;
    variable = 'New string'
-   variable = []`
+   variable = []```
 
 * ### types in functions
 
@@ -69,13 +69,13 @@
 
    examples:
 
-   `function throwError(message: string): never {
+   ```function throwError(message: string): never {
       throw new Error(message);
    }
    function infinite(message: string): never {
      while (true) {
      }
-   }`
+   }```
 
 * ### own types:
 
@@ -83,16 +83,16 @@
 
    example:
 
-   `type Login = string;
-   const login: login = 'admin'`
+   ```type Login = string;
+   const login: login = 'admin'```
 
 * ### several types
 
    example:
 
-   `type ID = string | number;
+   ```type ID = string | number;
    const id1: ID = 1234;
-   const id2: ID = '1234';`
+   const id2: ID = '1234';```
 
 * ### null & undefined
 
