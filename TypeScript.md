@@ -130,19 +130,45 @@ tsc <filename>
 ## Interfaces
 interfaces are like patterns for objects using to set types for all object attributes
 
-use `readonly` for attribute enabled only for reading
+* ### interface declaration
 
-use `?` for setting not required attribute
+   use `readonly` for attribute enabled only for reading
 
-example:
+   use `?` for setting not required attribute
 
-```javascript
-interface Rect {
-   readonly id: string,
-   color?: string,
-   size: {
-       width: number,
-       height: number,
+   example:
+
+   ```javascript
+   interface Rect {
+      readonly id: string,
+      color?: string,
+      size: {
+          width: number,
+          height: number,
+      }
    }
-}
-```
+
+   const rect: Rect = {
+      id: '1234',
+      color: '#ccc',
+      size: {
+          width: 20,
+          height: 30,
+      }
+   }
+   ```
+
+* ### object declaration of some interface without attributes
+   ```
+   const rect2 = {} as Rect;
+   ```
+   or
+   ```
+   const rect3 = <Rect>{};
+   ```
+
+* ### interface inheritance
+
+   ```
+   const rect3 = <Rect>{};
+   ```
