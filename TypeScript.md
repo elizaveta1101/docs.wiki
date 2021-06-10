@@ -13,6 +13,7 @@
   * [own types](https://github.com/elizaveta1101/docs/wiki/TypeScript#own-types)
   * [several types](https://github.com/elizaveta1101/docs/wiki/TypeScript#several-types)
   * [null & undefined](https://github.com/elizaveta1101/docs/wiki/TypeScript#null--undefined)
+* [Interfaces](https://github.com/elizaveta1101/docs/wiki/TypeScript#Interfaces)
 
 ## Installation
 
@@ -126,4 +127,22 @@ tsc <filename>
    type SomeType = string | null | undefined;
    ```
 
+## Interfaces
+interfaces are like patterns for objects using to set types for all object attributes
 
+use `readonly` for attribute enabled only for reading
+
+use `?` for setting not required attribute
+
+example:
+
+```javascript
+interface Rect {
+   readonly id: string,
+   color?: string,
+   size: {
+       width: number,
+       height: number,
+   }
+}
+```
