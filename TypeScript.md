@@ -7,7 +7,7 @@
   * [string](https://github.com/elizaveta1101/docs/wiki/TypeScript#string)
   * [arrays](https://github.com/elizaveta1101/docs/wiki/TypeScript#Arrays)
     * [tuple](https://github.com/elizaveta1101/docs/wiki/TypeScript#Tuple)
-  * [Any](https://github.com/elizaveta1101/docs/wiki/TypeScript#Any)
+  * [any](https://github.com/elizaveta1101/docs/wiki/TypeScript#Any)
   * [functions](https://github.com/elizaveta1101/docs/wiki/TypeScript#types-in-functions)
   * [never](https://github.com/elizaveta1101/docs/wiki/TypeScript#type-NEVER)
   * [own types](https://github.com/elizaveta1101/docs/wiki/TypeScript#own-types)
