@@ -16,14 +16,20 @@
 
 ## Installation
 
-```npm i -g typescript```
+```
+npm i -g typescript
+```
 
 ## Converting to js
-```tsc <filename>```
+```
+tsc <filename>
+```
 
 ## How to set type?
 
-```<const, let, var> <variable>: <type> = <value>```
+```
+<const, let, var> <variable>: <type> = <value>
+```
 
 ## Types
 
@@ -34,17 +40,26 @@
 
 * ### Arrays
 
-   ```<type>[]` or `Array<type>```
+```
+<type>[]` or `Array<type>
+```
 
-   example: ```number[], string[, Array<string>```
+   example: 
+```
+number[], string[, Array<string>
+```
 
   * ### Tuple - several types in one array
 
-   ```const <varible>: [type1, type2] = [value1, value2]```
+   ```
+const <varible>: [type1, type2] = [value1, value2]
+```
 
    example: 
 
-   ```const contact: [string, number] = ['Lisa', 1234]```
+   ```
+const contact: [string, number] = ['Lisa', 1234]
+```
 
 * ### Any 
 
