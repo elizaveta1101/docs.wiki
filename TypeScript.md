@@ -1,6 +1,13 @@
 * [Installation](https://github.com/elizaveta1101/docs/wiki/TypeScript#installation)
 * [Converting to js](https://github.com/elizaveta1101/docs/wiki/TypeScript#Converting-to-js)
-* [How to set type?](https://github.com/elizaveta1101/docs/wiki/TypeScript#How-to-set-type?)
+* [How to set type?](https://github.com/elizaveta1101/docs/wiki/TypeScript#How-to-set-type)
+* [Types](https://github.com/elizaveta1101/docs/wiki/TypeScript#Types)
+* * [boolean](https://github.com/elizaveta1101/docs/wiki/TypeScript#boolean)
+* * [number ](https://github.com/elizaveta1101/docs/wiki/TypeScript#number)
+* * [string](https://github.com/elizaveta1101/docs/wiki/TypeScript#string)
+* * [Types](https://github.com/elizaveta1101/docs/wiki/TypeScript#Types)
+* * [Types](https://github.com/elizaveta1101/docs/wiki/TypeScript#Types)
+* * [Types](https://github.com/elizaveta1101/docs/wiki/TypeScript#Types)
 
 ## Installation
 
@@ -13,7 +20,7 @@
 
 `<const, let, var> <variable>: <type> = <value>`
 
-## types
+## Types
 
 * ### boolean
 * ### number 
