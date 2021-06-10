@@ -16,14 +16,14 @@
 
 ## Installation
 
-`npm i -g typescript`
+```npm i -g typescript```
 
 ## Converting to js
-`tsc <filename>`
+```tsc <filename>```
 
 ## How to set type?
 
-`<const, let, var> <variable>: <type> = <value>`
+```<const, let, var> <variable>: <type> = <value>```
 
 ## Types
 
@@ -34,17 +34,17 @@
 
 * ### Arrays
 
-   `<type>[]` or `Array<type>`
+   ```<type>[]` or `Array<type>```
 
-   example: `number[], string[, Array<string>`
+   example: ```number[], string[, Array<string>```
 
   * ### Tuple - several types in one array
 
-   `const <varible>: [type1, type2] = [value1, value2]`
+   ```const <varible>: [type1, type2] = [value1, value2]```
 
    example: 
 
-   `const contact: [string, number] = ['Lisa', 1234]`
+   ```const contact: [string, number] = ['Lisa', 1234]```
 
 * ### Any 
 
@@ -52,15 +52,19 @@
 
    example: 
 
-   ```let variable: any = 42;
+   ```
+   let variable: any = 42;
    variable = 'New string'
-   variable = []```
+   variable = []
+   ```
 
 * ### types in functions
 
    if nothing returns then type = void
 
-   `function <name>(<value>: <type>, <value>: <type>, ...): <type> {}`
+   ```
+   function <name>(<value>: <type>, <value>: <type>, ...): <type> {}
+   ```
 
 
 * ### type NEVER
@@ -69,13 +73,15 @@
 
    examples:
 
-   ```function throwError(message: string): never {
+   ```
+   function throwError(message: string): never {
       throw new Error(message);
    }
    function infinite(message: string): never {
      while (true) {
      }
-   }```
+   }
+   ```
 
 * ### own types:
 
@@ -83,21 +89,25 @@
 
    example:
 
-   ```type Login = string;
-   const login: login = 'admin'```
+   ```
+   type Login = string;
+   const login: login = 'admin'
+   ```
 
 * ### several types
 
    example:
 
-   ```type ID = string | number;
+   ```
+   type ID = string | number;
    const id1: ID = 1234;
-   const id2: ID = '1234';```
+   const id2: ID = '1234';
+   ```
 
 * ### null & undefined
 
    example: 
 
-   `type SomeType = string | null | undefined;`
+   ```type SomeType = string | null | undefined;```
 
 
