@@ -21,7 +21,7 @@
 
    example: `number[], string[]`
 
-or
+   or
 
    `Array<type>`
 
