@@ -2,12 +2,17 @@
 * [Converting to js](https://github.com/elizaveta1101/docs/wiki/TypeScript#Converting-to-js)
 * [How to set type?](https://github.com/elizaveta1101/docs/wiki/TypeScript#How-to-set-type)
 * [Types](https://github.com/elizaveta1101/docs/wiki/TypeScript#Types)
-* * [boolean](https://github.com/elizaveta1101/docs/wiki/TypeScript#boolean)
-* * [number ](https://github.com/elizaveta1101/docs/wiki/TypeScript#number)
-* * [string](https://github.com/elizaveta1101/docs/wiki/TypeScript#string)
-* * [Types](https://github.com/elizaveta1101/docs/wiki/TypeScript#Types)
-* * [Types](https://github.com/elizaveta1101/docs/wiki/TypeScript#Types)
-* * [Types](https://github.com/elizaveta1101/docs/wiki/TypeScript#Types)
+  * [boolean](https://github.com/elizaveta1101/docs/wiki/TypeScript#boolean)
+  * [number ](https://github.com/elizaveta1101/docs/wiki/TypeScript#number)
+  * [string](https://github.com/elizaveta1101/docs/wiki/TypeScript#string)
+  * [arrays](https://github.com/elizaveta1101/docs/wiki/TypeScript#Arrays)
+    * [tuple](https://github.com/elizaveta1101/docs/wiki/TypeScript#Tuple)
+  * [Any](https://github.com/elizaveta1101/docs/wiki/TypeScript#Any)
+  * [functions](https://github.com/elizaveta1101/docs/wiki/TypeScript#types-in-functions)
+  * [never](https://github.com/elizaveta1101/docs/wiki/TypeScript#type-NEVER)
+  * [own types](https://github.com/elizaveta1101/docs/wiki/TypeScript#your-own-types)
+  * [several types](https://github.com/elizaveta1101/docs/wiki/TypeScript#several-types)
+  * [null & undefined](https://github.com/elizaveta1101/docs/wiki/TypeScript#several-types)
 
 ## Installation
 
@@ -22,18 +27,18 @@
 
 ## Types
 
-* ### boolean
-* ### number 
+* ### Boolean
+* ### Number 
    for int, float, bigint
-* ### string
+* ### String
 
-* ### Arrays:
+* ### Arrays
 
    `<type>[]` or `Array<type>`
 
    example: `number[], string[, Array<string>`
 
-* ### tuple - few types in one array
+  * ### Tuple - several types in one array
 
    `const <varible>: [type1, type2] = [value1, value2]`
 
@@ -41,7 +46,7 @@
 
    `const contact: [string, number] = ['Lisa', 1234]`
 
-* ### any 
+* ### Any 
 
    can chagne variable type in different parts of code without errors
 
@@ -51,7 +56,7 @@
    variable = 'New string'
    variable = []`
 
-* ### types in functions:
+* ### types in functions
 
    if nothing returns then type = void
 
@@ -81,7 +86,7 @@
    `type Login = string;
    const login: login = 'admin'`
 
-* ### using one of few possible types:
+* ### using one of several possible types:
 
    example:
 
