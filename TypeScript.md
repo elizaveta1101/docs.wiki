@@ -17,15 +17,9 @@
 
 * Arrays:
 
-   `<type>[]`
+   `<type>[]` or `Array<type>`
 
-   example: `number[], string[]`
-
-   or
-
-   `Array<type>`
-
-   example: `Array<string>`
+   example: `number[], string[, Array<string>`
 
 * tuple - few types in one array
 
