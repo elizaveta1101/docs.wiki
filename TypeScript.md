@@ -1,11 +1,15 @@
-## installation
+* [Installation](https://github.com/elizaveta1101/docs/wiki/TypeScript#installation)
+* [Converting to js](https://github.com/elizaveta1101/docs/wiki/TypeScript#Convertation-to-js)
+* [How to set type?](https://github.com/elizaveta1101/docs/wiki/TypeScript#How-to-set-type?)
+
+## Installation
 
 `npm i -g typescript`
 
-## convert to js
+## Converting to js
 `tsc <filename>`
 
-## how to set type?
+## How to set type?
 
 `<const, let, var> <variable>: <type> = <value>`
 
