@@ -1,4 +1,5 @@
 * [ES](https://github.com/elizaveta1101/docs/wiki/ES)
+* [TypeScript](https://github.com/elizaveta1101/docs/wiki/TypeScript)
 * [React](https://github.com/elizaveta1101/docs/wiki/React)
 * [Redux](https://github.com/elizaveta1101/docs/wiki/Redux)
 * [React Redux](https://github.com/elizaveta1101/docs/wiki/React-Redux)
